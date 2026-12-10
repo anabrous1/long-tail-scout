@@ -6,6 +6,8 @@ plain-language watchlist.**
 Built for the **Long Tail (CoinGecko × Solana) hackathon** — **AI Agents** track.
 Project started during the hackathon window (from 1 Dec 2026).
 
+**Live demo:** https://long-tail-scout-anabrous.vercel.app
+
 ---
 
 ## What it does
