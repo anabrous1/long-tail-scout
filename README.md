@@ -28,7 +28,15 @@ Most Solana token tools drown you in raw numbers. Long-Tail Scout's agent does t
    with the same engine, reading your token accounts from Solana mainnet (read-only: no
    transaction, no signature).
 
-## How CoinGecko is used (core, not decoration)
+## Screenshots
+
+![Scored scan with data-mode badge](docs/screenshots/01-scan.png)
+![Token detail: breakdown, risk flags, top traders](docs/screenshots/02-token-detail.png)
+![Watchlist with saved-at scores](docs/screenshots/03-watchlist.png)
+
+## How CoinGecko API is used
+
+CoinGecko is the core data engine here, not decoration.
 
 | CoinGecko API surface | Role in Long-Tail Scout |
 |---|---|
