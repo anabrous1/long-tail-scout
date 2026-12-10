@@ -1,0 +1,92 @@
+import type { PoolData } from './types';
+
+// Bundled sample pools, used ONLY as the last-resort fallback so the app
+// always renders (e.g. offline dev, CoinGecko rate limit). The UI labels
+// this mode clearly as "sample data". Values are illustrative, shaped like
+// real Solana long-tail pools.
+
+const now = Date.now();
+const hoursAgo = (h: number) => new Date(now - h * 3_600_000).toISOString();
+
+export const SAMPLE_POOLS: PoolData[] = [
+  {
+    poolAddress: 'SamplePool1111111111111111111111111111111111',
+    name: 'MOONCAT / SOL',
+    baseTokenMint: 'SampleMint111111111111111111111111111111111a',
+    baseTokenSymbol: 'MOONCAT',
+    priceUsd: 0.00421,
+    reserveUsd: 184_500,
+    volumeH1Usd: 21_300,
+    volumeH24Usd: 402_000,
+    priceChangeH1Pct: 6.4,
+    priceChangeH24Pct: 38.2,
+    txH24: { buys: 1_840, sells: 1_205, buyers: 640, sellers: 455 },
+    poolCreatedAt: hoursAgo(72),
+    fdvUsd: 4_210_000,
+    dexId: 'raydium',
+  },
+  {
+    poolAddress: 'SamplePool2222222222222222222222222222222222',
+    name: 'PEBBLE / SOL',
+    baseTokenMint: 'SampleMint222222222222222222222222222222222b',
+    baseTokenSymbol: 'PEBBLE',
+    priceUsd: 0.000183,
+    reserveUsd: 42_800,
+    volumeH1Usd: 3_150,
+    volumeH24Usd: 61_400,
+    priceChangeH1Pct: 2.1,
+    priceChangeH24Pct: 12.7,
+    txH24: { buys: 512, sells: 388, buyers: 210, sellers: 168 },
+    poolCreatedAt: hoursAgo(30 * 24),
+    fdvUsd: 915_000,
+    dexId: 'orca',
+  },
+  {
+    poolAddress: 'SamplePool3333333333333333333333333333333333',
+    name: 'ZIPPY / SOL',
+    baseTokenMint: 'SampleMint333333333333333333333333333333333c',
+    baseTokenSymbol: 'ZIPPY',
+    priceUsd: 0.0000091,
+    reserveUsd: 3_900,
+    volumeH1Usd: 890,
+    volumeH24Usd: 9_700,
+    priceChangeH1Pct: 212.0,
+    priceChangeH24Pct: 340.5,
+    txH24: { buys: 96, sells: 41, buyers: 58, sellers: 30 },
+    poolCreatedAt: hoursAgo(3),
+    fdvUsd: 91_000,
+    dexId: 'pump-fun',
+  },
+  {
+    poolAddress: 'SamplePool4444444444444444444444444444444444',
+    name: 'OLDIE / SOL',
+    baseTokenMint: 'SampleMint444444444444444444444444444444444d',
+    baseTokenSymbol: 'OLDIE',
+    priceUsd: 0.000672,
+    reserveUsd: 96_300,
+    volumeH1Usd: 210,
+    volumeH24Usd: 1_150,
+    priceChangeH1Pct: -0.4,
+    priceChangeH24Pct: -3.8,
+    txH24: { buys: 14, sells: 22, buyers: 9, sellers: 13 },
+    poolCreatedAt: hoursAgo(210 * 24),
+    fdvUsd: 2_350_000,
+    dexId: 'raydium',
+  },
+  {
+    poolAddress: 'SamplePool5555555555555555555555555555555555',
+    name: 'DUMPY / SOL',
+    baseTokenMint: 'SampleMint555555555555555555555555555555555e',
+    baseTokenSymbol: 'DUMPY',
+    priceUsd: 0.000031,
+    reserveUsd: 12_400,
+    volumeH1Usd: 4_020,
+    volumeH24Usd: 88_900,
+    priceChangeH1Pct: -18.9,
+    priceChangeH24Pct: -41.2,
+    txH24: { buys: 130, sells: 402, buyers: 71, sellers: 233 },
+    poolCreatedAt: hoursAgo(9 * 24),
+    fdvUsd: 310_000,
+    dexId: 'meteora',
+  },
+];
